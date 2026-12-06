@@ -1,0 +1,1050 @@
+{
+ "001": {
+  "name": "O sorriso do Noel",
+  "category": "Papai Noel e duendes"
+ },
+ "002": {
+  "name": "Noel de óculos",
+  "category": "Papai Noel e duendes"
+ },
+ "003": {
+  "name": "Duende da estrela",
+  "category": "Papai Noel e duendes"
+ },
+ "004": {
+  "name": "Duende dos corações",
+  "category": "Papai Noel e duendes"
+ },
+ "005": {
+  "name": "Dupla de ajudantes",
+  "category": "Papai Noel e duendes"
+ },
+ "006": {
+  "name": "Noel na chaminé",
+  "category": "Papai Noel e duendes"
+ },
+ "007": {
+  "name": "Duende do bosque",
+  "category": "Papai Noel e duendes"
+ },
+ "008": {
+  "name": "Um presente do Noel",
+  "category": "Papai Noel e duendes"
+ },
+ "009": {
+  "name": "Pinheiro clássico",
+  "category": "Árvores de Natal"
+ },
+ "010": {
+  "name": "Laços no pinheiro",
+  "category": "Árvores de Natal"
+ },
+ "011": {
+  "name": "Árvore de galhos",
+  "category": "Árvores de Natal"
+ },
+ "012": {
+  "name": "Árvore dos afetos",
+  "category": "Árvores de Natal"
+ },
+ "013": {
+  "name": "Pinheiro sob a neve",
+  "category": "Árvores de Natal"
+ },
+ "014": {
+  "name": "Fita de luz",
+  "category": "Árvores de Natal"
+ },
+ "015": {
+  "name": "Pequeno bosque",
+  "category": "Árvores de Natal"
+ },
+ "016": {
+  "name": "Natal no vaso",
+  "category": "Árvores de Natal"
+ },
+ "017": {
+  "name": "Guirlanda de folhas",
+  "category": "Guirlandas e folhagens"
+ },
+ "018": {
+  "name": "Guirlanda de pinheiro",
+  "category": "Guirlandas e folhagens"
+ },
+ "019": {
+  "name": "Guirlanda de azevinho",
+  "category": "Guirlandas e folhagens"
+ },
+ "020": {
+  "name": "Boas festas à porta",
+  "category": "Guirlandas e folhagens"
+ },
+ "021": {
+  "name": "Coração de ramos",
+  "category": "Guirlandas e folhagens"
+ },
+ "022": {
+  "name": "Buquê de Natal",
+  "category": "Guirlandas e folhagens"
+ },
+ "023": {
+  "name": "Guirlanda do passarinho",
+  "category": "Guirlandas e folhagens"
+ },
+ "024": {
+  "name": "Meia-lua de folhagens",
+  "category": "Guirlandas e folhagens"
+ },
+ "025": {
+  "name": "Sino com laço",
+  "category": "Sinos e laços"
+ },
+ "026": {
+  "name": "Sinos de boas-vindas",
+  "category": "Sinos e laços"
+ },
+ "027": {
+  "name": "Sino estrelado",
+  "category": "Sinos e laços"
+ },
+ "028": {
+  "name": "Sino entre ramos",
+  "category": "Sinos e laços"
+ },
+ "029": {
+  "name": "Trio de sininhos",
+  "category": "Sinos e laços"
+ },
+ "030": {
+  "name": "Laço de cetim",
+  "category": "Sinos e laços"
+ },
+ "031": {
+  "name": "Laço com pingentes",
+  "category": "Sinos e laços"
+ },
+ "032": {
+  "name": "Sino da porta",
+  "category": "Sinos e laços"
+ },
+ "033": {
+  "name": "Luz e carinho",
+  "category": "Velas e luz"
+ },
+ "034": {
+  "name": "Vela no castiçal",
+  "category": "Velas e luz"
+ },
+ "035": {
+  "name": "Três luzes",
+  "category": "Velas e luz"
+ },
+ "036": {
+  "name": "Vela de listras",
+  "category": "Velas e luz"
+ },
+ "037": {
+  "name": "Lanterna de Natal",
+  "category": "Velas e luz"
+ },
+ "038": {
+  "name": "Luz na janela",
+  "category": "Velas e luz"
+ },
+ "039": {
+  "name": "Vela e flor de Natal",
+  "category": "Velas e luz"
+ },
+ "040": {
+  "name": "Paz à luz de velas",
+  "category": "Velas e luz"
+ },
+ "041": {
+  "name": "Bola floco de neve",
+  "category": "Estrelas e enfeites"
+ },
+ "042": {
+  "name": "Bola de faixas",
+  "category": "Estrelas e enfeites"
+ },
+ "043": {
+  "name": "Bola coração",
+  "category": "Estrelas e enfeites"
+ },
+ "044": {
+  "name": "Trio de bolas",
+  "category": "Estrelas e enfeites"
+ },
+ "045": {
+  "name": "Estrela bordada",
+  "category": "Estrelas e enfeites"
+ },
+ "046": {
+  "name": "Estrela de Belém",
+  "category": "Estrelas e enfeites"
+ },
+ "047": {
+  "name": "Móbile natalino",
+  "category": "Estrelas e enfeites"
+ },
+ "048": {
+  "name": "Enfeite de casinha",
+  "category": "Estrelas e enfeites"
+ },
+ "049": {
+  "name": "Rena de laço",
+  "category": "Renas e passarinhos"
+ },
+ "050": {
+  "name": "Rena de cachecol",
+  "category": "Renas e passarinhos"
+ },
+ "051": {
+  "name": "Rena do azevinho",
+  "category": "Renas e passarinhos"
+ },
+ "052": {
+  "name": "Rena no bosque",
+  "category": "Renas e passarinhos"
+ },
+ "053": {
+  "name": "Rena entre presentes",
+  "category": "Renas e passarinhos"
+ },
+ "054": {
+  "name": "Passarinho no pinheiro",
+  "category": "Renas e passarinhos"
+ },
+ "055": {
+  "name": "Passarinhos e coração",
+  "category": "Renas e passarinhos"
+ },
+ "056": {
+  "name": "Passarinho de gorro",
+  "category": "Renas e passarinhos"
+ },
+ "057": {
+  "name": "Boneco de cartola",
+  "category": "Bonecos de neve"
+ },
+ "058": {
+  "name": "Neve e estrelas",
+  "category": "Bonecos de neve"
+ },
+ "059": {
+  "name": "Dupla na neve",
+  "category": "Bonecos de neve"
+ },
+ "060": {
+  "name": "Boneco com presente",
+  "category": "Bonecos de neve"
+ },
+ "061": {
+  "name": "Natal nevado",
+  "category": "Bonecos de neve"
+ },
+ "062": {
+  "name": "Boneco na bola",
+  "category": "Bonecos de neve"
+ },
+ "063": {
+  "name": "Boneco e sininho",
+  "category": "Bonecos de neve"
+ },
+ "064": {
+  "name": "Olá, inverno!",
+  "category": "Bonecos de neve"
+ },
+ "065": {
+  "name": "Biscoito sorridente",
+  "category": "Biscoitos e doçuras"
+ },
+ "066": {
+  "name": "Biscoitinha de laço",
+  "category": "Biscoitos e doçuras"
+ },
+ "067": {
+  "name": "Casal de biscoitos",
+  "category": "Biscoitos e doçuras"
+ },
+ "068": {
+  "name": "Bengala açucarada",
+  "category": "Biscoitos e doçuras"
+ },
+ "069": {
+  "name": "Bengalas cruzadas",
+  "category": "Biscoitos e doçuras"
+ },
+ "070": {
+  "name": "Casa de gengibre",
+  "category": "Biscoitos e doçuras"
+ },
+ "071": {
+  "name": "Biscoitos de Natal",
+  "category": "Biscoitos e doçuras"
+ },
+ "072": {
+  "name": "Pote de biscoitos",
+  "category": "Biscoitos e doçuras"
+ },
+ "073": {
+  "name": "A Sagrada Família",
+  "category": "Presépio e anjos"
+ },
+ "074": {
+  "name": "Noite em Belém",
+  "category": "Presépio e anjos"
+ },
+ "075": {
+  "name": "Menino na manjedoura",
+  "category": "Presépio e anjos"
+ },
+ "076": {
+  "name": "Anjo do amor",
+  "category": "Presépio e anjos"
+ },
+ "077": {
+  "name": "Anjo da estrela",
+  "category": "Presépio e anjos"
+ },
+ "078": {
+  "name": "Anjos em oração",
+  "category": "Presépio e anjos"
+ },
+ "079": {
+  "name": "Maria e o Menino",
+  "category": "Presépio e anjos"
+ },
+ "080": {
+  "name": "Nasceu o amor",
+  "category": "Presépio e anjos"
+ },
+ "081": {
+  "name": "Feliz Natal",
+  "category": "Frases para bordar"
+ },
+ "082": {
+  "name": "Paz, amor e alegria",
+  "category": "Frases para bordar"
+ },
+ "083": {
+  "name": "Natal em família",
+  "category": "Frases para bordar"
+ },
+ "084": {
+  "name": "Jesus nasceu",
+  "category": "Frases para bordar"
+ },
+ "085": {
+  "name": "Doce Natal",
+  "category": "Frases para bordar"
+ },
+ "086": {
+  "name": "Boas festas",
+  "category": "Frases para bordar"
+ },
+ "087": {
+  "name": "Feito com amor",
+  "category": "Frases para bordar"
+ },
+ "088": {
+  "name": "Esperança e luz",
+  "category": "Frases para bordar"
+ },
+ "089": {
+  "name": "Barrado de pinheiros",
+  "category": "Barrados e cantoneiras"
+ },
+ "090": {
+  "name": "Corações em festa",
+  "category": "Barrados e cantoneiras"
+ },
+ "091": {
+  "name": "Sinos no varal",
+  "category": "Barrados e cantoneiras"
+ },
+ "092": {
+  "name": "Folhagem contínua",
+  "category": "Barrados e cantoneiras"
+ },
+ "093": {
+  "name": "Cantoneira de azevinho",
+  "category": "Barrados e cantoneiras"
+ },
+ "094": {
+  "name": "Cantoneira de estrelas",
+  "category": "Barrados e cantoneiras"
+ },
+ "095": {
+  "name": "Barrado de bolas",
+  "category": "Barrados e cantoneiras"
+ },
+ "096": {
+  "name": "Barra de presentes",
+  "category": "Barrados e cantoneiras"
+ },
+ "097": {
+  "name": "Chocolate quente",
+  "category": "Natal na cozinha"
+ },
+ "098": {
+  "name": "Caneca de pinheiro",
+  "category": "Natal na cozinha"
+ },
+ "099": {
+  "name": "Café de Natal",
+  "category": "Natal na cozinha"
+ },
+ "100": {
+  "name": "Avental de Natal",
+  "category": "Natal na cozinha"
+ },
+ "101": {
+  "name": "Luva do forno",
+  "category": "Natal na cozinha"
+ },
+ "102": {
+  "name": "Receita de carinho",
+  "category": "Natal na cozinha"
+ },
+ "103": {
+  "name": "Bule em festa",
+  "category": "Natal na cozinha"
+ },
+ "104": {
+  "name": "Travessa de biscoitos",
+  "category": "Natal na cozinha"
+ },
+ "105": {
+  "name": "Meia do coração",
+  "category": "Presentes e pequenos motivos"
+ },
+ "106": {
+  "name": "Meia de inverno",
+  "category": "Presentes e pequenos motivos"
+ },
+ "107": {
+  "name": "Presentes empilhados",
+  "category": "Presentes e pequenos motivos"
+ },
+ "108": {
+  "name": "Trenó de presentes",
+  "category": "Presentes e pequenos motivos"
+ },
+ "109": {
+  "name": "Etiqueta de Natal",
+  "category": "Presentes e pequenos motivos"
+ },
+ "110": {
+  "name": "Flor de Natal",
+  "category": "Presentes e pequenos motivos"
+ },
+ "111": {
+  "name": "Sachê de carinho",
+  "category": "Presentes e pequenos motivos"
+ },
+ "112": {
+  "name": "Pinhas com laço",
+  "category": "Presentes e pequenos motivos"
+ },
+ "113": {
+  "name": "Café de Natal",
+  "category": "Natal na cozinha"
+ },
+ "114": {
+  "name": "Cozinha de festa",
+  "category": "Natal na cozinha"
+ },
+ "115": {
+  "name": "Biscoitos da vovó",
+  "category": "Natal na cozinha"
+ },
+ "116": {
+  "name": "Doce dezembro",
+  "category": "Natal na cozinha"
+ },
+ "117": {
+  "name": "Caneca de carinho",
+  "category": "Natal na cozinha"
+ },
+ "118": {
+  "name": "Casa perfumada",
+  "category": "Natal na cozinha"
+ },
+ "119": {
+  "name": "Receita de amor",
+  "category": "Natal na cozinha"
+ },
+ "120": {
+  "name": "Chá da noite feliz",
+  "category": "Natal na cozinha"
+ },
+ "121": {
+  "name": "Biscoitos e laços",
+  "category": "Natal na cozinha"
+ },
+ "122": {
+  "name": "Pão de mel",
+  "category": "Natal na cozinha"
+ },
+ "123": {
+  "name": "Cozinha iluminada",
+  "category": "Natal na cozinha"
+ },
+ "124": {
+  "name": "Festa na xícara",
+  "category": "Natal na cozinha"
+ },
+ "125": {
+  "name": "Pano de festa",
+  "category": "Natal na cozinha"
+ },
+ "126": {
+  "name": "Café com afeto",
+  "category": "Natal na cozinha"
+ },
+ "127": {
+  "name": "Doce presente",
+  "category": "Natal na cozinha"
+ },
+ "128": {
+  "name": "Noite de chocolate",
+  "category": "Natal na cozinha"
+ },
+ "129": {
+  "name": "Natal à mesa",
+  "category": "Natal na cozinha"
+ },
+ "130": {
+  "name": "Cantinho do chá",
+  "category": "Natal na cozinha"
+ },
+ "131": {
+  "name": "Cheirinho de Natal",
+  "category": "Natal na cozinha"
+ },
+ "132": {
+  "name": "Avental da festa",
+  "category": "Natal na cozinha"
+ },
+ "133": {
+  "name": "Café e pinheiros",
+  "category": "Natal na cozinha"
+ },
+ "134": {
+  "name": "Casa de doces",
+  "category": "Natal na cozinha"
+ },
+ "135": {
+  "name": "Mesa de carinho",
+  "category": "Natal na cozinha"
+ },
+ "136": {
+  "name": "Flor da ceia",
+  "category": "Mesa posta e botânica"
+ },
+ "137": {
+  "name": "Ramos de azevinho",
+  "category": "Mesa posta e botânica"
+ },
+ "138": {
+  "name": "Canto de pinheiro",
+  "category": "Mesa posta e botânica"
+ },
+ "139": {
+  "name": "Laço da mesa",
+  "category": "Mesa posta e botânica"
+ },
+ "140": {
+  "name": "Flores em par",
+  "category": "Mesa posta e botânica"
+ },
+ "141": {
+  "name": "Guirlanda dourada",
+  "category": "Mesa posta e botânica"
+ },
+ "142": {
+  "name": "Ramo de luz",
+  "category": "Mesa posta e botânica"
+ },
+ "143": {
+  "name": "Cantoneira de flores",
+  "category": "Mesa posta e botânica"
+ },
+ "144": {
+  "name": "Trilho de estrelas",
+  "category": "Mesa posta e botânica"
+ },
+ "145": {
+  "name": "Folhas entrelaçadas",
+  "category": "Mesa posta e botânica"
+ },
+ "146": {
+  "name": "Guardanapo de festa",
+  "category": "Mesa posta e botânica"
+ },
+ "147": {
+  "name": "Círculo de afeto",
+  "category": "Mesa posta e botânica"
+ },
+ "148": {
+  "name": "Ramo escarlate",
+  "category": "Mesa posta e botânica"
+ },
+ "149": {
+  "name": "Mesa de luz",
+  "category": "Mesa posta e botânica"
+ },
+ "150": {
+  "name": "Cantinho dourado",
+  "category": "Mesa posta e botânica"
+ },
+ "151": {
+  "name": "Coroa de pinhas",
+  "category": "Mesa posta e botânica"
+ },
+ "152": {
+  "name": "Laços e ramos",
+  "category": "Mesa posta e botânica"
+ },
+ "153": {
+  "name": "Flor em moldura",
+  "category": "Mesa posta e botânica"
+ },
+ "154": {
+  "name": "Guirlanda delicada",
+  "category": "Mesa posta e botânica"
+ },
+ "155": {
+  "name": "Meia lua botânica",
+  "category": "Mesa posta e botânica"
+ },
+ "156": {
+  "name": "Ramos de paz",
+  "category": "Mesa posta e botânica"
+ },
+ "157": {
+  "name": "Flores da família",
+  "category": "Mesa posta e botânica"
+ },
+ "158": {
+  "name": "Canto da ceia",
+  "category": "Mesa posta e botânica"
+ },
+ "159": {
+  "name": "Luz de Belém",
+  "category": "Natal de fé"
+ },
+ "160": {
+  "name": "Anjos da noite",
+  "category": "Natal de fé"
+ },
+ "161": {
+  "name": "Nasceu Jesus",
+  "category": "Natal de fé"
+ },
+ "162": {
+  "name": "Cruz entre ramos",
+  "category": "Natal de fé"
+ },
+ "163": {
+  "name": "Noite de oração",
+  "category": "Natal de fé"
+ },
+ "164": {
+  "name": "Estrela que guia",
+  "category": "Natal de fé"
+ },
+ "165": {
+  "name": "Paz na manjedoura",
+  "category": "Natal de fé"
+ },
+ "166": {
+  "name": "Anjo de carinho",
+  "category": "Natal de fé"
+ },
+ "167": {
+  "name": "Luz e esperança",
+  "category": "Natal de fé"
+ },
+ "168": {
+  "name": "Coroa de fé",
+  "category": "Natal de fé"
+ },
+ "169": {
+  "name": "Natal abençoado",
+  "category": "Natal de fé"
+ },
+ "170": {
+  "name": "Céu de Belém",
+  "category": "Natal de fé"
+ },
+ "171": {
+  "name": "Deus conosco",
+  "category": "Natal de fé"
+ },
+ "172": {
+  "name": "Sinos de alegria",
+  "category": "Natal de fé"
+ },
+ "173": {
+  "name": "Anjo mensageiro",
+  "category": "Natal de fé"
+ },
+ "174": {
+  "name": "Amor que nasceu",
+  "category": "Natal de fé"
+ },
+ "175": {
+  "name": "Estrela da promessa",
+  "category": "Natal de fé"
+ },
+ "176": {
+  "name": "O verdadeiro Natal",
+  "category": "Natal de fé"
+ },
+ "177": {
+  "name": "Oração em família",
+  "category": "Natal de fé"
+ },
+ "178": {
+  "name": "Caminho de luz",
+  "category": "Natal de fé"
+ },
+ "179": {
+  "name": "Paz e fé",
+  "category": "Natal de fé"
+ },
+ "180": {
+  "name": "Anjo do lar",
+  "category": "Natal de fé"
+ },
+ "181": {
+  "name": "Noite santa",
+  "category": "Natal de fé"
+ },
+ "182": {
+  "name": "Presentes sob a árvore",
+  "category": "Presentes e enfeites"
+ },
+ "183": {
+  "name": "Laço de carinho",
+  "category": "Presentes e enfeites"
+ },
+ "184": {
+  "name": "Sinos da porta",
+  "category": "Presentes e enfeites"
+ },
+ "185": {
+  "name": "Meias da lareira",
+  "category": "Presentes e enfeites"
+ },
+ "186": {
+  "name": "Enfeites de família",
+  "category": "Presentes e enfeites"
+ },
+ "187": {
+  "name": "Passarinho de Natal",
+  "category": "Presentes e enfeites"
+ },
+ "188": {
+  "name": "Coração de presente",
+  "category": "Presentes e enfeites"
+ },
+ "189": {
+  "name": "Casinha iluminada",
+  "category": "Presentes e enfeites"
+ },
+ "190": {
+  "name": "Bolas da árvore",
+  "category": "Presentes e enfeites"
+ },
+ "191": {
+  "name": "Cartão bordado",
+  "category": "Presentes e enfeites"
+ },
+ "192": {
+  "name": "Pássaros no bosque",
+  "category": "Presentes e enfeites"
+ },
+ "193": {
+  "name": "Laço e estrela",
+  "category": "Presentes e enfeites"
+ },
+ "194": {
+  "name": "Três presentes",
+  "category": "Presentes e enfeites"
+ },
+ "195": {
+  "name": "Meia com doces",
+  "category": "Presentes e enfeites"
+ },
+ "196": {
+  "name": "Guirlanda de sinos",
+  "category": "Presentes e enfeites"
+ },
+ "197": {
+  "name": "Estrelas penduradas",
+  "category": "Presentes e enfeites"
+ },
+ "198": {
+  "name": "Coração natalino",
+  "category": "Presentes e enfeites"
+ },
+ "199": {
+  "name": "Casa de afeto",
+  "category": "Presentes e enfeites"
+ },
+ "200": {
+  "name": "Enfeites do bosque",
+  "category": "Presentes e enfeites"
+ },
+ "201": {
+  "name": "Presente de luz",
+  "category": "Presentes e enfeites"
+ },
+ "202": {
+  "name": "Festa dos sinos",
+  "category": "Presentes e enfeites"
+ },
+ "203": {
+  "name": "Árvore de carinho",
+  "category": "Presentes e enfeites"
+ },
+ "204": {
+  "name": "Noel deixou presentes",
+  "category": "Presentes e enfeites"
+ },
+ "205": {
+  "name": "Feliz Natal clássico",
+  "category": "Frases e molduras"
+ },
+ "206": {
+  "name": "Boas festas douradas",
+  "category": "Frases e molduras"
+ },
+ "207": {
+  "name": "Amor em casa",
+  "category": "Frases e molduras"
+ },
+ "208": {
+  "name": "Natal em família",
+  "category": "Frases e molduras"
+ },
+ "209": {
+  "name": "Paz e amor",
+  "category": "Frases e molduras"
+ },
+ "210": {
+  "name": "Gratidão",
+  "category": "Frases e molduras"
+ },
+ "211": {
+  "name": "Feito à mão",
+  "category": "Frases e molduras"
+ },
+ "212": {
+  "name": "Noite feliz",
+  "category": "Frases e molduras"
+ },
+ "213": {
+  "name": "Luz no lar",
+  "category": "Frases e molduras"
+ },
+ "214": {
+  "name": "Que seja doce",
+  "category": "Frases e molduras"
+ },
+ "215": {
+  "name": "Fé e esperança",
+  "category": "Frases e molduras"
+ },
+ "216": {
+  "name": "Natal com afeto",
+  "category": "Frases e molduras"
+ },
+ "217": {
+  "name": "Lar abençoado",
+  "category": "Frases e molduras"
+ },
+ "218": {
+  "name": "Alegria",
+  "category": "Frases e molduras"
+ },
+ "219": {
+  "name": "Amor sem fim",
+  "category": "Frases e molduras"
+ },
+ "220": {
+  "name": "Moldura de azevinho",
+  "category": "Frases e molduras"
+ },
+ "221": {
+  "name": "Moldura de flores",
+  "category": "Frases e molduras"
+ },
+ "222": {
+  "name": "Moldura de pinheiros",
+  "category": "Frases e molduras"
+ },
+ "223": {
+  "name": "Moldura de estrelas",
+  "category": "Frases e molduras"
+ },
+ "224": {
+  "name": "Moldura de laços",
+  "category": "Frases e molduras"
+ },
+ "225": {
+  "name": "Moldura da ceia",
+  "category": "Frases e molduras"
+ },
+ "226": {
+  "name": "Moldura de sinos",
+  "category": "Frases e molduras"
+ },
+ "227": {
+  "name": "Moldura de presentes",
+  "category": "Frases e molduras"
+ },
+ "228": {
+  "name": "Mini pinheiro",
+  "category": "Mini bordados e barrados"
+ },
+ "229": {
+  "name": "Mini flor de Natal",
+  "category": "Mini bordados e barrados"
+ },
+ "230": {
+  "name": "Mini estrela",
+  "category": "Mini bordados e barrados"
+ },
+ "231": {
+  "name": "Mini sino",
+  "category": "Mini bordados e barrados"
+ },
+ "232": {
+  "name": "Mini presente",
+  "category": "Mini bordados e barrados"
+ },
+ "233": {
+  "name": "Mini coração",
+  "category": "Mini bordados e barrados"
+ },
+ "234": {
+  "name": "Mini vela",
+  "category": "Mini bordados e barrados"
+ },
+ "235": {
+  "name": "Mini passarinho",
+  "category": "Mini bordados e barrados"
+ },
+ "236": {
+  "name": "Mini laço",
+  "category": "Mini bordados e barrados"
+ },
+ "237": {
+  "name": "Mini bola",
+  "category": "Mini bordados e barrados"
+ },
+ "238": {
+  "name": "Mini biscoito",
+  "category": "Mini bordados e barrados"
+ },
+ "239": {
+  "name": "Mini anjo",
+  "category": "Mini bordados e barrados"
+ },
+ "240": {
+  "name": "Mini meia",
+  "category": "Mini bordados e barrados"
+ },
+ "241": {
+  "name": "Mini ramo",
+  "category": "Mini bordados e barrados"
+ },
+ "242": {
+  "name": "Barrado de luzes",
+  "category": "Mini bordados e barrados"
+ },
+ "243": {
+  "name": "Barrado de pinheiros",
+  "category": "Mini bordados e barrados"
+ },
+ "244": {
+  "name": "Barrado de presentes",
+  "category": "Mini bordados e barrados"
+ },
+ "245": {
+  "name": "Barrado de doçuras",
+  "category": "Mini bordados e barrados"
+ },
+ "246": {
+  "name": "Barrado de enfeites",
+  "category": "Mini bordados e barrados"
+ },
+ "247": {
+  "name": "Barrado de corações",
+  "category": "Mini bordados e barrados"
+ },
+ "248": {
+  "name": "Barrado de neve",
+  "category": "Mini bordados e barrados"
+ },
+ "249": {
+  "name": "Cantoneira de sinos",
+  "category": "Mini bordados e barrados"
+ },
+ "250": {
+  "name": "Cantoneira de laços",
+  "category": "Mini bordados e barrados"
+ },
+ "AN01": {
+  "name": "Um novo ciclo",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN02": {
+  "name": "Brinde à vida",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN03": {
+  "name": "Meia-noite",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN04": {
+  "name": "Paz no coração",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN05": {
+  "name": "Esperança",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN06": {
+  "name": "Gratidão pelo ano",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN07": {
+  "name": "Estrelas do futuro",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN08": {
+  "name": "Luz do novo ano",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN09": {
+  "name": "Fé para recomeçar",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN10": {
+  "name": "Ano de amor",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN11": {
+  "name": "Brinde e estrelas",
+  "category": "Especial de Ano-Novo"
+ },
+ "AN12": {
+  "name": "Bem-vindo 2027",
+  "category": "Especial de Ano-Novo"
+ }
+}

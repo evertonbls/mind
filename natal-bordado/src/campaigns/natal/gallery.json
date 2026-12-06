@@ -1,0 +1,23 @@
+{
+  "categories": [
+    { "id": "noel", "title": "Papai Noel e personagens", "use": "Panos de prato e bastidores", "codes": ["001", "002", "004", "006", "050", "057"] },
+    { "id": "arvores", "title": "Árvores de Natal", "use": "Panos de prato e toalhas", "codes": ["009", "010", "012", "013", "014", "016"] },
+    { "id": "guirlandas", "title": "Guirlandas e folhagens", "use": "Bastidores e mesa posta", "codes": ["017", "019", "020", "021", "022", "023"] },
+    { "id": "presepio", "title": "Sagrada Família e presépios", "use": "Bastidores e presentes", "codes": ["073", "074", "075", "077", "159", "169"] },
+    { "id": "frases", "title": "Frases natalinas", "use": "Bastidores, toalhas e presentes", "codes": ["081", "082", "083", "085", "205", "209"] },
+    { "id": "cozinha", "title": "Panos de prato", "use": "Natal na cozinha", "codes": ["113", "117", "123", "131", "097", "100"] },
+    { "id": "mesa", "title": "Mesa posta", "use": "Guardanapos, jogos americanos e toalhas", "codes": ["136", "140", "146", "154", "137", "143"] },
+    { "id": "barrados", "title": "Barrados e cantoneiras", "use": "Toalhas, guardanapos e barras", "codes": ["089", "090", "091", "093", "094", "246"] },
+    { "id": "mini", "title": "Pequenos bordados", "use": "Etiquetas, sachês e peças rápidas", "codes": ["228", "232", "238", "105", "110", "111"] },
+    { "id": "presentes", "title": "Presentes e lembrancinhas", "use": "Saquinhos, enfeites e lembranças", "codes": ["182", "186", "192", "200", "107", "108"] }
+  ],
+  "inspiration": {
+    "4": ["113", "117", "123", "131"],
+    "5": ["136", "140", "146", "154"],
+    "6": ["159", "163", "169", "177"],
+    "7": ["182", "186", "192", "200"],
+    "8": ["205", "209", "215", "223"],
+    "9": ["228", "232", "238", "246"]
+  },
+  "anoNovo": ["AN01", "AN02", "AN03", "AN04"]
+}
