@@ -1,33 +1,42 @@
 import Image from "next/image";
 import type { Campaign } from "@/campaigns/types";
-import { Section, Title } from "../ui";
+import { Head, Section } from "../ui";
 
 export function Bonus({ c }: { c: Campaign }) {
+  const b = c.bonus;
   return (
-    <Section className="bg-paper">
-      <Title center>{c.bonus.title}</Title>
-      <p className="mx-auto mt-4 max-w-xl text-center text-ink-soft">Incluídos no Plano Completo.</p>
-      <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-6">
-        {c.bonus.items.map((b, i) => (
-          <article key={b.title} className={i < 3 ? "lg:col-span-2" : "lg:col-span-3"}>
-            <div className="flex h-60 items-start justify-center gap-3 overflow-hidden rounded-xl bg-linen px-4 pt-6">
-              {b.images.map((im, k) =>
+    <Section id="bonus" className="linen" wide>
+      <Head eyebrow={b.eyebrow} title={b.title} intro={b.intro} />
+      <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+        {b.items.map((it, i) => (
+          <article key={it.title} className={`card overflow-hidden ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"}`}>
+            <div className="relative flex h-56 items-end justify-center gap-3 overflow-hidden bg-gradient-to-b from-gold-soft/70 to-linen px-5 pt-8">
+              <span className={`absolute left-3 top-3 z-10 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-white ${it.tag === "Bônus" ? "bg-wine" : "bg-pine"}`}>
+                {it.tag}
+              </span>
+              {it.images.map((im, k) =>
                 im.w / im.h > 1 ? (
-                  <div key={im.src} className={`hoop mt-6 w-32 flex-none ${k ? "-ml-6 mt-12" : ""}`}>
-                    <div className="hoop-clip"><Image src={im.src} alt={im.alt} width={im.w} height={im.h} className="h-full w-full scale-[1.18] object-cover" sizes="128px" /></div>
+                  <div key={im.src} className={`hoop mb-6 w-32 flex-none ${k ? "-ml-8 mb-12" : ""}`}>
+                    <div className="hoop-clip">
+                      <Image src={im.src} alt={im.alt} width={im.w} height={im.h} className="h-full w-full scale-[1.18] object-cover" sizes="128px" />
+                    </div>
                   </div>
                 ) : (
-                  <div key={im.src} className={`page-shadow overflow-hidden rounded-t-md bg-paper ${b.images.length > 1 ? "w-[42%]" : "w-[52%]"}`}>
+                  <div key={im.src} className={`page-shadow overflow-hidden rounded-t-md bg-paper ${it.images.length > 1 ? "w-[40%]" : "w-[48%]"} ${k ? "-rotate-0" : ""}`}>
                     <Image src={im.src} alt={im.alt} width={im.w} height={im.h} className="w-full" sizes="(min-width: 1024px) 170px, 40vw" />
                   </div>
                 ),
               )}
             </div>
-            <p className="mt-5 text-[13px] font-bold text-wine">{b.tag}</p>
-            <h3 className="mt-1 text-[1.75rem]">{b.title}</h3>
-            <p className="mt-1 text-[15px] text-ink-soft">{b.text}</p>
+            <div className="px-5 pb-6 pt-4">
+              <h3 className="text-[1.25rem] !text-wine">{it.title}</h3>
+              <p className="mt-1.5 text-[14px] leading-relaxed text-ink-soft">{it.text}</p>
+            </div>
           </article>
         ))}
+      </div>
+      <div className="mt-10 text-center">
+        <a href="#oferta" className="btn btn-pine">{b.cta}</a>
       </div>
     </Section>
   );

@@ -3,15 +3,13 @@ import { PageEvents } from "./PageEvents";
 import { StickyCta } from "./StickyCta";
 import { Bonus } from "./sections/Bonus";
 import { Collections } from "./sections/Collections";
-import { Demo } from "./sections/Demo";
 import { Faq } from "./sections/Faq";
 import { FinalCta } from "./sections/FinalCta";
 import { Footer } from "./sections/Footer";
 import { Hero } from "./sections/Hero";
 import { How } from "./sections/How";
 import { Offer } from "./sections/Offer";
-import { Pain } from "./sections/Pain";
-import { Season } from "./sections/Season";
+import { Preview } from "./sections/Preview";
 import { Testimonials } from "./sections/Testimonials";
 import { Transformation } from "./sections/Transformation";
 
@@ -21,11 +19,9 @@ export function Landing({ c, v }: { c: Campaign; v: Variant }) {
     <>
       <Hero c={c} v={v} />
       <main>
-        <Season month={c.season.month} day={c.season.day} label={c.season.label} />
-        <Demo c={c} />
-        <Pain c={c} />
-        <Transformation c={c} />
+        <Preview c={c} />
         <Collections c={c} />
+        <Transformation c={c} />
         <How c={c} />
         <Bonus c={c} />
         <Testimonials c={c} />

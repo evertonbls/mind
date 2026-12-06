@@ -1,25 +1,23 @@
-import Image from "next/image";
 import type { Campaign } from "@/campaigns/types";
-import { acabamentoImg } from "@/lib/catalog";
-import { Arrow } from "../ui";
+import { Arrow, brl } from "../ui";
 
 export function FinalCta({ c }: { c: Campaign }) {
+  const f = c.finalCta;
+  const [ess, com] = c.offer.plans;
   return (
-    <section className="linen px-4 py-16 sm:px-6 md:py-24">
-      <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
-        <div className="hoop mx-auto w-56 sm:w-72">
-          <div className="hoop-clip">
-            <Image src={acabamentoImg("209")} alt="Estudo de acabamento: Paz e amor" width={516} height={440} className="h-full w-full scale-[1.18] object-cover" sizes="288px" />
-          </div>
-        </div>
-        <div className="text-center md:text-left">
-          <h2 className="text-[2.15rem] sm:text-5xl">{c.finalCta.title}</h2>
-          <p className="mt-4 text-lg text-ink-soft">{c.finalCta.text}</p>
-          <a href="#oferta" className="btn mt-8 w-full sm:w-auto" data-cta="final">
-            {c.finalCta.cta} <Arrow className="h-5 w-5" />
-          </a>
-          <p className="mt-3 text-sm text-ink-soft">{c.hero.priceFrom}. {c.hero.access}</p>
-        </div>
+    <section className="bg-wine px-4 py-16 text-center sm:px-6 md:py-24">
+      <div className="mx-auto max-w-2xl">
+        <p className="eyebrow !text-white/70">{f.eyebrow}</p>
+        <h2 className="mt-3 text-[2.1rem] !text-white sm:text-[3rem]">{f.title}</h2>
+        <p className="mt-4 text-[17px] text-white/80 sm:text-lg">{f.text}</p>
+        <a href="#oferta" className="btn btn-white mt-8 w-full sm:w-auto sm:px-10" data-cta="final">
+          {f.cta} <Arrow className="h-5 w-5" />
+        </a>
+        <p className="mt-5 text-[13px] text-white/75">
+          Plano {ess.name} <strong className="text-white">{brl(ess.price)}</strong> ({ess.riscos} riscos)
+          <span className="mx-2" aria-hidden="true">•</span>
+          Plano {com.name} <strong className="text-white">{brl(com.price)}</strong> ({com.riscos} riscos + 12 de Ano-Novo)
+        </p>
       </div>
     </section>
   );

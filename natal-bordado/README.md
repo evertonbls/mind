@@ -47,7 +47,7 @@ Revise também, em `src/campaigns/natal/index.ts`:
 
 ## Ângulos de anúncio (testes A/B)
 
-Cada ângulo é uma página estática com a mesma oferta e outra headline, subheadline e imagens do topo:
+Cada ângulo é uma página estática com a mesma oferta e outro rótulo, headline e subheadline no topo. Todas as headlines abrem com 250 riscos de Natal, a quantidade real do Plano Completo (os 12 de Ano-Novo ficam como bônus, separados):
 
 | URL | Ângulo |
 |---|---|

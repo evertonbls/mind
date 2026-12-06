@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Lato } from "next/font/google";
+import { Fraunces, Work_Sans } from "next/font/google";
 import { ACTIVE_CAMPAIGN as c } from "@/campaigns";
 import { TrackingScripts } from "@/components/TrackingScripts";
 import { site } from "@/config/site";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-cormorant", display: "swap" });
-const lato = Lato({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-lato", display: "swap" });
+const fraunces = Fraunces({ subsets: ["latin"], weight: ["600", "700", "800", "900"], variable: "--font-fraunces", display: "swap" });
+const work = Work_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-work", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -28,7 +28,7 @@ export const viewport: Viewport = { themeColor: "#26483B", width: "device-width"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${cormorant.variable} ${lato.variable}`}>
+    <html lang="pt-BR" className={`${fraunces.variable} ${work.variable}`}>
       <body>
         {children}
         <TrackingScripts />

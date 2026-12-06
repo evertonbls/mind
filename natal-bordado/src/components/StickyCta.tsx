@@ -24,17 +24,17 @@ export function StickyCta({ label, price }: { label: string; price: string }) {
   }, []);
   return (
     <div
-      className={`fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-gold/50 bg-paper/95 px-4 pt-2.5 backdrop-blur transition-transform md:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-ink/10 bg-white/95 px-4 pt-2.5 backdrop-blur transition-transform md:hidden ${
         show ? "translate-y-0" : "translate-y-full"
       }`}
       style={{ paddingBottom: "max(10px, env(safe-area-inset-bottom))" }}
       aria-hidden={!show}
     >
-      <p className="text-[14px] leading-tight text-ink-soft">
-        <span className="block font-serif text-xl font-semibold text-pine">{price}</span>
-        Acesso imediato
+      <p className="text-[13px] leading-tight text-ink-soft">
+        <span className="block font-serif text-[17px] font-extrabold text-wine">250 riscos de Natal</span>
+        {price}
       </p>
-      <a href="#oferta" tabIndex={show ? 0 : -1} className="btn min-h-12 px-6 py-2.5 text-base">{label}</a>
+      <a href="#oferta" tabIndex={show ? 0 : -1} className="btn btn-sm min-h-12 px-6">{label}</a>
     </div>
   );
 }

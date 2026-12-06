@@ -4,66 +4,90 @@ import Image from "next/image";
 import { useState } from "react";
 import type { Campaign } from "@/campaigns/types";
 import { galleryCategories } from "@/lib/catalog";
-import { Title } from "../ui";
+import { Check, Head } from "../ui";
 
-/** Galeria por coleção. Mostra miniaturas pequenas (não servem para impressão). */
+function Folder({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 28 22" className={className} aria-hidden="true">
+      <path d="M1 4a3 3 0 0 1 3-3h6l3 3h11a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3z" fill="currentColor" />
+    </svg>
+  );
+}
+
+/** Janela que imita o material por dentro: pastas das coleções à esquerda, miniaturas à direita. */
 export function Collections({ c }: { c: Campaign }) {
+  const s = c.inside;
   const [active, setActive] = useState(galleryCategories[0].id);
   const cat = galleryCategories.find((g) => g.id === active) ?? galleryCategories[0];
   return (
-    <section id="colecoes" className="bg-paper px-4 py-16 sm:px-6 md:py-24">
-      <div className="mx-auto max-w-6xl">
-        <div className="grid items-end gap-8 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
-          <div>
-            <Title>{c.collections.title}</Title>
-            <p className="mt-4 text-ink-soft">{c.collections.intro}</p>
-          </div>
-          <dl className="grid grid-cols-3 gap-3 text-center">
-            {c.collections.stats.map((s) => (
-              <div key={s.label} className="rounded-lg bg-linen px-2 py-4">
-                <dt className="sr-only">{s.label}</dt>
-                <dd className="font-serif text-4xl font-semibold leading-none text-wine">{s.value}</dd>
-                <dd className="mt-1.5 text-[13px] leading-snug text-ink-soft">{s.label}</dd>
+    <section id="colecoes" className="linen px-4 py-16 sm:px-6 md:py-24">
+      <div className="mx-auto max-w-5xl">
+        <Head eyebrow={s.eyebrow} title={s.title} intro={s.text} />
+
+        <div className="card relative mt-12 overflow-hidden !rounded-[28px] bg-[#f7efe9] p-3 sm:p-8">
+          <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-gold-soft/50" aria-hidden="true" />
+          <div className="pointer-events-none absolute -bottom-28 -right-20 h-72 w-72 rounded-full bg-gold-soft/50" aria-hidden="true" />
+          <p className="relative text-center font-serif text-[1.6rem] font-extrabold text-pine sm:text-[2.1rem]">Por dentro do {c.productName}</p>
+          <p className="relative mx-auto mt-1 max-w-md text-center text-[14px] text-ink-soft sm:text-[15px]">Coleções organizadas para você achar o risco certo em minutos</p>
+
+          <div className="relative mx-auto mt-6 max-w-4xl overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-[0_24px_50px_-30px_rgb(0_0_0/0.5)]">
+            <div className="flex items-center gap-2 bg-pine px-4 py-3">
+              <span className="h-2.5 w-2.5 rounded-full bg-[#e07a5f]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-gold" />
+              <span className="h-2.5 w-2.5 rounded-full bg-[#9db59f]" />
+              <p className="flex-1 pr-10 text-center text-[13px] font-bold uppercase tracking-[0.12em] text-white">{s.windowTitle}</p>
+            </div>
+            <div className="grid md:grid-cols-[250px_minmax(0,1fr)]">
+              <div className="border-b border-ink/8 bg-paper md:border-b-0 md:border-r">
+                <p className="hidden px-5 pt-5 text-[12px] font-bold uppercase tracking-[0.12em] text-wine md:block">19 coleções</p>
+                <div role="tablist" aria-label="Coleções" className="no-scrollbar flex gap-1 overflow-x-auto p-2 md:flex-col md:overflow-visible md:p-3">
+                  {galleryCategories.map((g) => (
+                    <button
+                      key={g.id}
+                      role="tab"
+                      id={`tab-${g.id}`}
+                      aria-selected={g.id === active}
+                      aria-controls="painel-colecao"
+                      onClick={() => setActive(g.id)}
+                      className={`flex min-h-11 flex-none items-center gap-2.5 whitespace-nowrap rounded-lg px-3 py-2 text-left text-[14px] leading-tight transition-colors md:whitespace-normal ${
+                        g.id === active ? "bg-pine-soft font-bold text-pine" : "text-ink-soft hover:bg-linen"
+                      }`}
+                    >
+                      <Folder className={`h-4 w-5 flex-none ${g.id === active ? "text-pine" : "text-[#8fa58f]"}`} />
+                      {g.title}
+                    </button>
+                  ))}
+                  <p className="hidden px-3 pt-2 text-[12px] font-bold text-wine md:block">+ 9 outras coleções</p>
+                </div>
               </div>
-            ))}
-          </dl>
-        </div>
-
-        <div className="no-scrollbar -mx-4 mt-10 overflow-x-auto px-4 sm:mx-0 sm:px-0" role="tablist" aria-label="Coleções">
-          <div className="flex w-max gap-2 sm:w-auto sm:flex-wrap">
-            {galleryCategories.map((g) => (
-              <button
-                key={g.id}
-                role="tab"
-                id={`tab-${g.id}`}
-                aria-selected={g.id === active}
-                aria-controls="painel-colecao"
-                onClick={() => setActive(g.id)}
-                className={`min-h-11 whitespace-nowrap rounded-full border px-4 text-[15px] font-bold transition-colors ${
-                  g.id === active ? "border-pine bg-pine text-paper" : "border-gold/60 bg-paper text-pine hover:border-pine"
-                }`}
-              >
-                {g.title}
-              </button>
-            ))}
+              <div id="painel-colecao" role="tabpanel" aria-labelledby={`tab-${cat.id}`} className="p-4 sm:p-5">
+                <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-pine">
+                  {cat.title} <span className="font-normal normal-case tracking-normal text-ink-soft">· ideal para {cat.use.toLowerCase()}</span>
+                </p>
+                <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                  {cat.items.map((it) => (
+                    <li key={it.code} className="overflow-hidden rounded-xl border border-ink/8 bg-paper">
+                      <Image src={it.img} alt={`Risco ${it.code}: ${it.name}`} width={360} height={360} className="aspect-square w-full p-2" sizes="(min-width: 768px) 180px, 45vw" />
+                      <p className="border-t border-ink/6 bg-white px-2 py-2 text-center text-[12px] font-bold leading-tight text-ink">{it.name}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div className="relative mt-6 flex flex-col items-center gap-3">
+            <a href="#oferta" className="btn btn-sm px-6">{s.cta}</a>
+            <p className="text-center text-[12px] text-ink-soft">{s.windowNote}</p>
           </div>
         </div>
 
-        <div id="painel-colecao" role="tabpanel" aria-labelledby={`tab-${cat.id}`} className="mt-6 rounded-xl bg-linen p-4 sm:p-6">
-          <p className="mb-4 text-[15px] text-ink-soft">
-            <strong className="text-pine">{cat.title}.</strong> Ideal para: {cat.use.toLowerCase()}.
-          </p>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-            {cat.items.map((it) => (
-              <li key={it.code} className="rounded-lg bg-paper p-2">
-                <Image src={it.img} alt={`Risco ${it.code}: ${it.name}`} width={360} height={360} className="aspect-square w-full" sizes="(min-width: 1024px) 170px, (min-width: 640px) 30vw, 45vw" />
-                <p className="mt-1 px-1 text-[13px] font-bold leading-snug text-pine">{it.name}</p>
-                <p className="px-1 text-[12px] text-ink-soft">Risco {it.code}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <p className="mt-4 text-[13px] text-ink-soft">Amostra em baixa resolução. Os arquivos para impressão são liberados após a compra.</p>
+        <ul className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
+          {s.points.map((pt) => (
+            <li key={pt} className="flex items-center gap-2.5 rounded-xl border border-ink/8 bg-white px-4 py-3 text-[14px] font-semibold text-ink">
+              <Check className="h-4 w-4 flex-none text-pine" /> {pt}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
