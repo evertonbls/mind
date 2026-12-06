@@ -63,9 +63,11 @@ O ângulo é enviado como parâmetro `variant` nos eventos ViewContent e Initiat
 
 ## Rastreamento
 
+O Pixel da Meta (1096195466206984) e a Nexofy já vêm ligados no código (`src/config/tracking.ts`). Para trocar sem mexer no código, use `NEXT_PUBLIC_META_PIXEL_ID` e `NEXT_PUBLIC_NEXOFY_KEY`. Não cole os códigos do pixel ou da Nexofy na página: eles já estão lá, e colar de novo duplica os eventos.
+
 | Evento | Quando dispara |
 |---|---|
-| PageView | Uma vez por carregamento (código base do Meta Pixel) |
+| PageView | Uma vez por carregamento. Com a Nexofy ligada, quem dispara é o script da Nexofy (`data-auto-page-view`); o pixel da página só faz o `init`. Sem a Nexofy, o próprio pixel dispara |
 | ViewContent / `view_item` | Uma vez por carregamento, com valor mínimo da oferta (R$ 10,00) |
 | InitiateCheckout / `begin_checkout` | No clique de um botão de plano, com valor e ID do plano. Cliques repetidos em 2 segundos são ignorados |
 | Purchase | **Não é disparado pela página.** Configure na plataforma de checkout (pixel ou API de conversões nativa) e/ou na UTMify, que recebem a confirmação real do pagamento |
